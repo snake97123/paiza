@@ -1,5 +1,4 @@
 <?php
-
 function buildTree(int $n): array
 {
     $tree = array_fill(1, $n, []);
